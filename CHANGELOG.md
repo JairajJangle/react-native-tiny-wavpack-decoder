@@ -1,3 +1,17 @@
+## [1.2.0](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/compare/v1.1.9...v1.2.0) (2026-12-23)
+
+### Features
+
+* **ios:** support swift package manager ([88947bb](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/88947bb41638054a3cc9b4fc249bef12360ddca1))
+
+### Documentation
+
+* **readme:** describe the ios setup with swift package manager ([4561575](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/4561575b07af2211677c52e5d200d1a878b77855))
+
+### Tests
+
+* check the swift package manager support ([da42048](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/da420489959557802b0faf19a73a32b198a42cd9))
+
 ## [1.1.9](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/compare/v1.1.8...v1.1.9) (2026-12-23)
 
 ### Bug Fixes
