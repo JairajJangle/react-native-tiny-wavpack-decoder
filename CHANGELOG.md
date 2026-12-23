@@ -1,3 +1,35 @@
+## [1.1.9](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/compare/v1.1.8...v1.1.9) (2026-12-23)
+
+### Bug Fixes
+
+* **android:** support built-in kotlin of agp 9 ([98a59b8](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/98a59b8d79418cfea2dc8b6f168b21f9c0e25908))
+
+### Documentation
+
+* **contributing:** explain the pinned root react-native version ([c856b0d](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/c856b0d5d7836543fb9a7bddd4ffa37680362915))
+
+### Miscellaneous Chores
+
+* **deps:** bump cross-spawn, terser and ws ([bc76a65](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/bc76a6586117137f622b7deaac071a7f55b3845a))
+* **deps:** bump es-toolkit to 1.54.0 ([80f8f31](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/80f8f31b99f515523d90931494e39d5350b5a796))
+* **deps:** bump postcss-selector-parser and semver ([8769671](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/8769671f81ffa0421b78923bceb8dc2eced4bd01))
+* **deps:** bump release-it to 21 and node to 24.24.0 ([de4d322](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/de4d322d20390efbedb9e7bd7ce186206b64dd38))
+* **deps:** bump vulnerable transitive deps ([bca1a60](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/bca1a6019cf17ff1ab29a8e96205a31cd1d7b95b))
+* **deps:** patch dependabot security alerts via lockfile refresh ([01385cb](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/01385cb5c4f96116c7fb18cd5a054a89bddecd69))
+* **deps:** patch fast-uri, body-parser and launch-editor advisories ([ca86d1a](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/ca86d1a710041c7ee612cdf7d0d7a22dc3d15315))
+* **example:** match the ios scheme file name to the build script ([a77a14f](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/a77a14f385f44ae2984cad58abe34150774b0044))
+* **example:** upgrade to react native 0.89.1 ([56326bd](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/56326bd0a0fa6710dc74c7a46ac8e7ed580d3112))
+
+### Continuous Integration
+
+* release a major for breaking commits ([a5f0fce](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/a5f0fce570e9f889703376297218ab10381a8b60))
+* **release:** list every commit type in release notes ([8d67db1](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/8d67db1704731f6be80f3aa24871f737b937e0a5))
+* report the real result of the ios build ([4bb1353](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/4bb1353c1d2778c5864f733f4f57bdb3a2a225e7))
+
+### Tests
+
+* cover the public api ([744a1f4](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/commit/744a1f4d0f3bdad9e231ae64615780ce9455a0a9))
+
 ## [1.1.8](https://github.com/JairajJangle/react-native-tiny-wavpack-decoder/compare/v1.1.7...v1.1.8) (2026-09-06)
 
 
