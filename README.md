@@ -40,7 +40,10 @@ A lightweight React Native Turbo Module for decoding WavPack audio files to WAV 
 
 2. **Link native dependencies**:
 
-   - For iOS, install CocoaPods dependencies:
+   - For iOS with Swift Package Manager (the default for new apps since React Native 0.89), the module is auto-linked via React Native.
+     - On React Native 0.87 and 0.88, run `npx react-native spm update` after you install the package. If the app still reports that `TinyWavPackDecoderModule` could not be found, clean the build folder in Xcode (Product > Clean Build Folder) and build again.
+     - If your app has a patch that adds a `Package.swift` to this library (for example, the output of `npx react-native spm scaffold` saved with `patch-package`), delete the patch. The library ships its own `Package.swift`.
+   - For iOS with CocoaPods, install the pods:
      ```bash
      cd ios && pod install
      ```
