@@ -24,6 +24,7 @@
     "ios",
     "cpp",
     "*.podspec",
+    "Package.swift",
     "react-native.config.js",
     "!ios/build",
     "!android/build",
@@ -186,6 +187,9 @@
       "javaPackageName": "com.tinywavpackdecoder"
     },
     "includesGeneratedCode": true
+  },
+  "swiftpmConfig": {
+    "name": "ReactNativeTinyWavpackDecoder"
   },
   "create-react-native-library": {
     "type": "turbo-module",
